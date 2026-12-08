@@ -1,3 +1,3 @@
-# Universal-Development-Ecosystem
+# Plant-Disease-Detection
 
 ## Coming Soon....         
